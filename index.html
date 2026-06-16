@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Blog & Presentation Prompt Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Blog & Presentation Prompt Generator</h1>
+    <p>Create professional prompts for ChatGPT, Gemini, Claude, Gamma, Canva AI and more.</p>
+
+    <div class="form">
+
+        <label>Topic</label>
+        <input type="text" id="topic" placeholder="Example: Artificial Intelligence in Healthcare">
+
+        <label>Content Format</label>
+        <select id="format">
+            <option value="blog">Blog Post</option>
+            <option value="presentation">Presentation Slides</option>
+        </select>
+
+        <label>Target Audience</label>
+        <select id="audience">
+            <option>Students</option>
+            <option>Beginners</option>
+            <option>Professionals</option>
+            <option>Business Owners</option>
+            <option>Researchers</option>
+        </select>
+
+        <label>Tone</label>
+        <select id="tone">
+            <option>Professional</option>
+            <option>Friendly</option>
+            <option>Educational</option>
+            <option>Formal</option>
+            <option>Persuasive</option>
+        </select>
+
+        <label>Length / Slides</label>
+        <select id="length">
+            <option>Short</option>
+            <option>Medium</option>
+            <option>Long</option>
+            <option>5 Slides</option>
+            <option>10 Slides</option>
+            <option>15 Slides</option>
+        </select>
+
+        <label>Purpose</label>
+        <select id="purpose">
+            <option>Educate</option>
+            <option>Inform</option>
+            <option>Explain</option>
+            <option>Sell</option>
+            <option>Research</option>
+        </select>
+
+        <label>Additional Instructions</label>
+        <textarea id="instructions" rows="4"></textarea>
+
+        <div class="checkboxes">
+            <label>
+                <input type="checkbox" id="seo">
+                Include SEO Suggestions
+            </label>
+
+            <label>
+                <input type="checkbox" id="visuals">
+                Include Visual Suggestions
+            </label>
+        </div>
+
+        <button onclick="generatePrompt()">Generate Prompt</button>
+
+    </div>
+
+    <div class="output-section">
+        <h2>Generated Prompt</h2>
+        <textarea id="output" rows="15"></textarea>
+        <button onclick="copyPrompt()">Copy Prompt</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
